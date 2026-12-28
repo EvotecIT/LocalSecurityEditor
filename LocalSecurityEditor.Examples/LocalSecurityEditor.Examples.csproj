@@ -2,7 +2,7 @@
 
 		<PropertyGroup>
 			<OutputType>Exe</OutputType>
-			<TargetFrameworks>net472;net8.0-windows;net9.0-windows</TargetFrameworks>
+			<TargetFrameworks>net472;net10.0-windows</TargetFrameworks>
 		</PropertyGroup>
 
 		<!-- Ensure restore produces runtime-specific assets for CI invoking win-x86 -->

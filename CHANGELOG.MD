@@ -1,7 +1,8 @@
 ﻿#### LocalSecurityEditor Release History
 
 #### Unreleased
-- Target frameworks: add `net9.0-windows`, keep `net8.0-windows`, `netstandard2.0`; restore `net472` for classic .NET. Dropped obsolete TFMs.
+- **Breaking:** .NET 8 and .NET 9 are no longer supported. Use .NET 10. .NET Standard 2.0 and .NET Framework 4.7.2 stay.
+- Target frameworks: `net10.0-windows`, `netstandard2.0` and `net472`.
 - Strict policy handling restored: `LsaOpenPolicy` uses `POLICY_ALL_ACCESS` and enumeration throws `UnauthorizedAccessException` on `ACCESS_DENIED` (empty only for `NO_MORE_ENTRIES`).
 - Added async APIs: `GetStateAsync`, `EnumerateAsync`, `GetByRightAsync`, `GetByShortNameAsync`, `AddAsync`, `RemoveAsync`, `SetAsync` and async extension helpers.
 - Performance: cache enum values for `Enumerate`/`GetByRight`/`GetByShortName` to avoid repeated allocations.
