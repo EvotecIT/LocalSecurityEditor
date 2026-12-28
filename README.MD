@@ -5,7 +5,7 @@
   <a href="https://www.nuget.org/packages/LocalSecurityEditor"><img alt="NuGet" src="https://img.shields.io/nuget/v/LocalSecurityEditor"></a>
   <a href="#"><img alt=".NET Framework" src="https://img.shields.io/badge/.NET%20Framework-4.7.2-512BD4"></a>
   <a href="#"><img alt=".NET Standard" src="https://img.shields.io/badge/.NET%20Standard-2.0-512BD4"></a>
-  <a href="#"><img alt=".NET (Windows)" src="https://img.shields.io/badge/.NET%20(Windows)-8.0%20%7C%209.0-512BD4"></a>
+  <a href="#"><img alt=".NET (Windows)" src="https://img.shields.io/badge/.NET%20(Windows)-10.0-512BD4"></a>
   <a href="#"><img alt="Platform" src="https://img.shields.io/badge/Platform-Windows--only-blue"></a>
 </p>
 

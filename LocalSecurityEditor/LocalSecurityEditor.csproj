@@ -11,15 +11,15 @@
 		  explicit Windows qualifiers to avoid platform analyzer warnings (CA1416)
 		  while retaining .NET Standard and classic .NET Framework targets.
 		-->
-		<!-- Slim, supported target set: .NET 8/9 on Windows + netstandard2.0 for broad reach -->
-		<TargetFrameworks>netstandard2.0;net472;net8.0-windows;net9.0-windows</TargetFrameworks>
+		<!-- Slim, supported target set: .NET 10 on Windows + netstandard2.0 for broad reach -->
+		<TargetFrameworks>netstandard2.0;net472;net10.0-windows</TargetFrameworks>
 
 		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
 		<Company>Evotec</Company>
 		<Authors>Przemyslaw Klys</Authors>
 
 		<PackageId>LocalSecurityEditor</PackageId>
-		<PackageTags>net472;net8.0-windows;net9.0-windows;netstandard2.0;security;lsa;user-rights;windows</PackageTags>
+		<PackageTags>net472;net10.0-windows;netstandard2.0;security;lsa;user-rights;windows</PackageTags>
 		<PackageProjectUrl>https://github.com/evotecit/LocalSecurityEditor</PackageProjectUrl>
 		<!-- Use PackageLicenseExpression to avoid NU5125 deprecation warning -->
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
